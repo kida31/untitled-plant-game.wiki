@@ -1,6 +1,7 @@
 # Game Design Document
 
 ## Gameplay
+
 - wake up
 - sow seeds (optional)
 - water plants
