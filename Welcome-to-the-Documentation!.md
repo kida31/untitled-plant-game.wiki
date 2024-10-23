@@ -1,5 +1,3 @@
-Welcome to the untitled-plant-game wiki!
-
 # Game Design Document
 
 ## Gameplay
