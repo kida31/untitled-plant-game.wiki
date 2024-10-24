@@ -1,27 +1,33 @@
+# Inventory Game Design
+
+Items that are on the ground are different from Items in the Inventory.
+While Items have to have several properties that take up storage, Inventory Items are only supposed to be a miniature view of the actual item. It's basically like Windows Folder Links.
+
+## Categories
+
+The inventory has category tabs that show only the respective Items. The Player can switch Category Tabs by clicking on them (or use a button that we have to bind yet).
+Categories so far:
+- Seeds
+- Herbs (harvested things)
+- Medicine (crafted things)
+
 ## Visualizing
 
-### Tool Menu
+The HUD
 
-![tool menu collapsed (press T to switch tools)](![]('/Users/leagayer/Library/Mobile Documents/com~apple~CloudDocs/HdM/Semester 9/Plant_Game/Media/HUD_everything_closed.jpeg'))
+![HUD_everything_closed](https://github.com/user-attachments/assets/f44a5ee8-1064-4804-a877-787734c8eb58)
 
-tool menu collapsed (press T to switch tools)
+Tools menu opened
 
-![tool menu open (T press and hold) ]()
+![HUD_Tools_open](https://github.com/user-attachments/assets/9283097d-8448-4b37-aedb-fcdcc3983108)
 
-tool menu open (T press and hold) 
+Inventory Overlay when opened
 
-- when opened drag and drop tools to reorganize
+![Inventory_Overlay](https://github.com/user-attachments/assets/1d86b928-649a-4a91-b30c-d23f535ab7d5)
 
-### Inventory Menu
+- when opened drag and drop tools to reorganize (use Godot Drag and Drop, I heard its easy)
 
-![inventory menu icon with button indicator]()
 
-inventory menu icon with button indicator
+### Inventory overlay
 
-![Inventory overlay]()
-
-Inventory overlay
-
-- pressing the Inventory Button <I> opens the inventory overlay
-- inventory has tabs that categorize the content in seeds, herbs (harvested produce), and medicine (prepared produce)
-- “use item” generally works only with seeds
+- pressing the Inventory Button "I" opens and closes the inventory overlay
