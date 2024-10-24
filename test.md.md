@@ -1,4 +1,6 @@
-# 3D Models in STL
+# Test - Things you can do with the wiki feature
+
+## 3D Models in STL
 [[https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-stl-3d-models]]
 ```stl
 solid Exported from Blender-3.1.0
