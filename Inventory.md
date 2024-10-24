@@ -2,7 +2,7 @@
 
 ### Tool Menu
 
-![tool menu collapsed (press T to switch tools)]()
+![tool menu collapsed (press T to switch tools)](![]('/Users/leagayer/Library/Mobile Documents/com~apple~CloudDocs/HdM/Semester 9/Plant_Game/Media/HUD_everything_closed.jpeg'))
 
 tool menu collapsed (press T to switch tools)
 
