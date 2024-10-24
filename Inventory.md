@@ -3,6 +3,10 @@
 Items that are on the ground are different from Items in the Inventory.
 While Items have to have several properties that take up storage, Inventory Items are only supposed to be a miniature view of the actual item. It's basically like Windows Folder Links.
 
+There are a limited number of slots and Items can be stacked up to 99.
+
+On hover, Items have a description Box with text.
+
 ## Categories
 
 The inventory has category tabs that show only the respective Items. The Player can switch Category Tabs by clicking on them (or use a button that we have to bind yet).
