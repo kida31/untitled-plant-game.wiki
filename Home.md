@@ -25,19 +25,23 @@ The Main character's inventory can be accessed at all times and shows the items 
 ### [Vending Machine](./Vending-Machine)
 
 TODO: make not empty
+***
 The Main Character can sell their produce and crafts to earn some money because capitalism exists.
 
 ### [Seed Shop](./Seed-Shop)
 
 TODO: make not empty
+***
 To harvest plants, the main character has to grow them from seed. Luckily there's someone selling some seeds for cash.
 
 ### [Dialogue](./Dialogue)
 
 TODO: make not empty
+***
 The main character can talk to NPCs or get a dialogue window when interacting with e.g. the vending machine
 
 ### [Tools](./Tools)
 
 TODO: make not empty
+***
 The main character uses Tools especially farming tools to work around the farm.
