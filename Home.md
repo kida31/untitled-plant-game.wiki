@@ -22,11 +22,11 @@ They may turn yellow or wilted if you don’t take care of them properly!
 
 The Main character's inventory can be accessed at all times and shows the items in possession sorted by their category.
 
-### [Vending Machine](./Vending Machine)
+### [Vending Machine](./Vending-Machine)
 
 The Main Character can sell their produce and crafts to earn some money because capitalism exists.
 
-### [Seed Shop](./Seed Shop)
+### [Seed Shop](./Seed-Shop)
 
 To harvest plants, the main character has to grow them from seed. Luckily there's someone selling some seeds for cash.
 
