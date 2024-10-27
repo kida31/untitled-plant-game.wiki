@@ -33,10 +33,12 @@
     - NPC walks to vending machine
     - when vending machine is the closest Interactable, NPC interacts
     - NPC removes first (or random) Item from the vending machine 
+        - each time: sell 10% of stock but at least 1 item
         - does it get deleted?
     - goddesses wallet gets added the amount of the item's sale price
     - optional dialogue appears over the NPCs head 
     - X amount of faith gets added to goddesses faith system
     - NPCs don't need to have wallets on their own
+- "occasionally" meaning: 
 
 Optional: Upgrades may enable more sales per day
