@@ -28,8 +28,6 @@ The Main Character can sell their produce and crafts to earn some money because 
 
 ### [Seed Shop](./Seed-Shop)
 
-TODO: make not empty
-***
 To harvest plants, the main character has to grow them from seed. Luckily there's someone selling some seeds for cash.
 
 ### [Dialogue](./Dialogue)
