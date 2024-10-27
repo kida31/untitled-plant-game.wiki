@@ -38,3 +38,5 @@
     - optional dialogue appears over the NPCs head 
     - X amount of faith gets added to goddesses faith system
     - NPCs don't need to have wallets on their own
+
+Optional: Upgrades may enable more sales per day
