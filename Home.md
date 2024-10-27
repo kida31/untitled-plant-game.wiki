@@ -37,3 +37,5 @@ The main character can talk to NPCs or get a dialogue window when interacting wi
 ### [Tools](./Tools)
 
 The main character uses Tools especially farming tools to work around the farm.
+
+### [Upcoming Mechanics](./Upcoming-Mechanics)
