@@ -24,8 +24,6 @@ The Main character's inventory can be accessed at all times and shows the items 
 
 ### [Vending Machine](./Vending-Machine)
 
-TODO: make not empty
-***
 The Main Character can sell their produce and crafts to earn some money because capitalism exists.
 
 ### [Seed Shop](./Seed-Shop)
