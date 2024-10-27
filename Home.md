@@ -32,8 +32,6 @@ To harvest plants, the main character has to grow them from seed. Luckily there'
 
 ### [Dialogue](./Dialogue)
 
-TODO: make not empty
-***
 The main character can talk to NPCs or get a dialogue window when interacting with e.g. the vending machine
 
 ### [Tools](./Tools)
