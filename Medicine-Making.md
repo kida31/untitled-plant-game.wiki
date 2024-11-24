@@ -1,6 +1,6 @@
 ## **Drying**
 
-![](https://assets.manufactum.de/p/066/066414/66414_01.jpg/herb-dryer-spruce-wood.jpg%20)
+![](https://assets.manufactum.de/p/066/066414/66414_01.jpg/herb-dryer-spruce-wood.jpg%20=300px)
 
 
 - uses a drying rack
