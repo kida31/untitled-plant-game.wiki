@@ -38,7 +38,7 @@ The main character can talk to NPCs or get a dialogue window when interacting wi
 
 The main character uses Tools especially farming tools to work around the farm.
 
-### [Medicine Making](./Medicine Making)
+### [Medicine Making](./Medicine-Making)
 
 The harvested herbs can be made into medicine using different methods.
 
