@@ -9,7 +9,7 @@
 
 ***
 
-### Technical Implementation 
+## Technical Implementation 
 - Plants are instantiated as Prefabs in the NodeTree when a Player plants a seed on a SoilTile. 
 - Only one Plant can exist on one SoilTile.
 - Soil and Plants are rendered via a TileMapLayer
@@ -22,4 +22,10 @@
   * Absorption & consumption rates of water/sun
   * isHarbestable
 - Plantcontroller is responsible for updating all the plants for updating the plants on day change and midday
-- 
+
+***
+ 
+### How to make new Plants?
+- Create a PlantData Resource with requirements for 7 Stages (Seed, Sprouting, Vegetating, Budding, Flowering, Ripening)
+- Add a TileSet for the Plant and note the id of the tileset you added down in PlantMap.cs `GetTileSetId`
+- Add the item (seed), that is used to plant the plant, add a SeedComponent to the item that refers the PlantName
