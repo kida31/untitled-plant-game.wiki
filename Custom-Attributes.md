@@ -15,9 +15,9 @@ class Foo {
 class MyFeature {
 
   [Unstable("Or may be subject to change")
-  public Foo() {}
+  public void Foo() {}
 
   [Unstable("This is often referred to as Experimental")]
-  public Bar() {}
+  public void Bar() {}
 }
 ```
