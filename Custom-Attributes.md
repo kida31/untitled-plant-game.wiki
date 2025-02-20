@@ -21,3 +21,10 @@ class MyFeature {
   public void Bar() {}
 }
 ```
+
+## Singleton
+
+```csharp
+[Singleton] // Just a reminder for readability
+class MySingletonObject
+```
