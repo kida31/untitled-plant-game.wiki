@@ -19,5 +19,4 @@ For shoulder buttons we assume one set (one left, and one on the right), which a
 
 ## Control Scheme
 
-
-## WIP
+## Input Remapper
