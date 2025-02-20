@@ -1,4 +1,6 @@
-# Control Scheme
+# Input
+
+WIP
 
 ## Foreword / Terminology
 
@@ -14,5 +16,8 @@ We assume one **analogue stick** and a **D-Pad** on the left hand side of the co
 Directional input will be referenced to with `⬆⬅⬇➡`.
 
 For shoulder buttons we assume one set (one left, and one on the right), which are referred to as `LB` and `RB`.
+
+## Control Scheme
+
 
 ## WIP
