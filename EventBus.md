@@ -2,4 +2,4 @@
 
 Used for major events that are interesting to multiple parts of the game.
 
-**WIP**
+**Page is WIP**
