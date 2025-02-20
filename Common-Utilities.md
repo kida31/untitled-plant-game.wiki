@@ -4,3 +4,5 @@
 ### BBColor
 ### BBImage
 ### Note on usage of RichTextLabels and BBCode
+
+## Logger
