@@ -1,3 +1,5 @@
+**THIS PAGE IS OUTDATED!**
+
 ## Goals
 - simple/few interactions as possible
 - avoid complicated "playing price tag" (moonlighter)
